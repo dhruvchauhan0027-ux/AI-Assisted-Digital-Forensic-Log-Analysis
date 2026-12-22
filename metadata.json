@@ -1,0 +1,6 @@
+{
+  "name": "LogForensics Lab",
+  "description": "AI-assisted digital log forensics workbench using Isolation Forest anomaly detection, interactive event timelines, open-source dataset presets, and runnable Python script export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
